@@ -1,0 +1,17 @@
+# Context Foundry build artifacts
+.context-foundry/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temp files
+*.tmp
+*.log
