@@ -2153,7 +2153,9 @@
       "source": "agentAgentflow_3",
       "sourceHandle": "agentAgentflow_3-output-agentAgentflow",
       "target": "directReplyAgentflow_0",
-      "type": "agentFlow"
+      "targetHandle": "directReplyAgentflow_0-input",
+      "type": "buttonedge",
+      "label": "complete"
     },
     {
       "id": "edge_cond_loop",
@@ -2191,7 +2193,9 @@
       "source": "agentAgentflow_4",
       "sourceHandle": "agentAgentflow_4-output-agentAgentflow",
       "target": "directReplyAgentflow_1",
-      "type": "agentFlow"
+      "targetHandle": "directReplyAgentflow_1-input",
+      "type": "buttonedge",
+      "label": "complete"
     }
   ]
 }
